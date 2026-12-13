@@ -1,0 +1,19 @@
+# Build artifacts
+*.exe
+*.obj
+*.pdb
+
+# Local verification harness and artifacts (not published)
+verify.ps1
+check_pcapng.py
+make_test_pcapng.py
+make_test_pcap.cpp
+build_all.ps1
+classic_out.txt
+pcapng_out.txt
+test_traffic.pcap
+test_traffic.pcapng
+live_out.pcapng
+wirehound_passive_arp.txt
+wirehound_discovered_vlan.txt
+above_*.txt
